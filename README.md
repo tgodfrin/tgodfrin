@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Salut, moi c'est Thomas
 
-<!--
-**tgodfrin/tgodfrin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Développeur Full-Stack  
+💡 Passionné par le développement web et les architectures propres  
+🚀 Toujours en train d'apprendre et de construire de nouveaux projets  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Stack Technique
+
+### 🌐 Frontend
+- HTML / CSS  
+- JavaScript  
+- Angular  
+
+### ⚙️ Backend
+- Java (Spring)  
+- Python (Flask)  
+
+### 🗄️ Base de données & Conception
+- Modélisation Merise  
+- UML / Programmation Orientée Objet (POO)  
+
+### 🧰 Outils & Environnement  
+- Git / GitHub  
+- Docker  
+- Figma  
+- Développement & intégration d’API REST
